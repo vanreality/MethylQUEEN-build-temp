@@ -1,0 +1,6 @@
+rust_lib/*/target
+mq_tool.egg-info
+rust_lib/*/Cargo.lock
+.history
+pentabase_rs/target
+pentabase_rs/Cargo.lock

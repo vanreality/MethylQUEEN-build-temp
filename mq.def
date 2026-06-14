@@ -1,0 +1,141 @@
+# MethylQUEEN (mq-tool) Singularity definition
+#
+# Intended for Sylabs Cloud remote build via a TEMPORARY PUBLIC GitHub mirror.
+# See BUILD.md workflow in repo comments below, or follow these steps:
+#
+#   1. Push a snapshot to a temporary public repo (example URL below).
+#   2. Paste/upload this mq.def at https://cloud.sylabs.io/builder and submit.
+#   3. Download mq.sif when the build succeeds.
+#   4. Delete the temporary public GitHub repo.
+#
+# Optional overrides (CLI only):
+#   singularity build --remote \
+#     --build-arg GIT_REPO=https://github.com/YOUR_USER/MethylQUEEN-build-temp.git \
+#     --build-arg GIT_REF=main \
+#     mq.sif mq.def
+#
+# Run examples:
+#   singularity exec --nv mq.sif mq --help
+#   singularity exec --nv mq.sif mq download_mq
+
+Bootstrap: docker
+From: nvidia/cuda:12.1.0-cudnn8-devel-ubuntu22.04
+
+%arguments
+    GIT_REPO=https://github.com/vanreailty/MethylQUEEN-build-temp.git
+    GIT_REF=main
+
+%labels
+    Author Shiyu Fan
+    Application MethylQUEEN
+    Version mq-tool-0.4.0
+    Python 3.11
+    CUDA 12.1
+    PyTorch 2.4.1
+
+%post
+    set -e
+
+    export DEBIAN_FRONTEND=noninteractive
+
+    apt-get update && apt-get install -y --no-install-recommends \
+        wget ca-certificates git curl \
+        build-essential pkg-config \
+        gawk coreutils \
+        libssl-dev zlib1g-dev libbz2-dev liblzma-dev libcurl4-openssl-dev \
+        && rm -rf /var/lib/apt/lists/*
+
+    # Fetch source from temporary public mirror (no auth required).
+    rm -rf /opt/MethylQUEEN
+    git clone --depth 1 --branch {{ GIT_REF }} {{ GIT_REPO }} /opt/MethylQUEEN
+    test -f /opt/MethylQUEEN/setup.py
+    test -f /opt/MethylQUEEN/pyproject.toml
+
+    # Miniforge for Python 3.11 and bioinformatics CLI tools
+    wget -q https://github.com/conda-forge/miniforge/releases/latest/download/Miniforge3-Linux-x86_64.sh -O /tmp/miniforge.sh
+    bash /tmp/miniforge.sh -b -p /opt/conda
+    rm /tmp/miniforge.sh
+
+    . /opt/conda/etc/profile.d/conda.sh
+
+    mamba create -y -n mq \
+        -c conda-forge -c bioconda \
+        python=3.11 \
+        pip \
+        samtools \
+        bedtools \
+        pigz \
+        htslib
+
+    conda activate mq
+
+    python -m pip install --upgrade pip setuptools wheel "setuptools-rust==1.12.0"
+
+    # Install CUDA-enabled PyTorch first so pip install . does not pull CPU wheels
+    python -m pip install --no-cache-dir \
+        torch==2.4.1 torchvision==0.19.1 \
+        --index-url https://download.pytorch.org/whl/cu121
+
+    # Dependencies declared in setup.py plus extras used by training/inference code
+    python -m pip install --no-cache-dir \
+        "click<8.2" \
+        rich-click==1.8.3 \
+        rich==13.8.0 \
+        pysam==0.23.3 \
+        xopen==2.0.2 \
+        tqdm==4.67.1 \
+        polars==1.36.1 \
+        huggingface_hub \
+        transformers==4.44.2 \
+        tokenizers==0.19.1 \
+        datasets==3.5.0 \
+        peft==0.13.2 \
+        einops \
+        scikit-learn \
+        matplotlib \
+        pyarrow \
+        numpy
+
+    # Rust toolchain for compiling the pentabase_conv extension (rust-htslib)
+    curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --default-toolchain stable
+    . /root/.cargo/env
+    rustup default stable
+
+    cd /opt/MethylQUEEN
+    python -m pip install --no-cache-dir --no-deps .
+
+    # Sanity checks during build
+    mq --help
+    pentabase_conv --help
+    samtools --version
+    bedtools --version
+    pigz --version 2>&1 | head -n 1
+
+    conda clean -afy
+    rm -rf /root/.cargo/registry /root/.cargo/git /root/.cache/pip /opt/MethylQUEEN/.git
+
+%environment
+    export PATH=/opt/conda/envs/mq/bin:/opt/conda/bin:/root/.cargo/bin:$PATH
+    export CONDA_DEFAULT_ENV=mq
+    export PYTHONNOUSERSITE=1
+    export LC_ALL=C
+    export LANG=C
+    export POLARS_FMT_NO_VERSION=1
+    export MQ_TOOL_HOME=/root/.mq_tool
+
+%runscript
+    exec "$@"
+
+%test
+    . /opt/conda/etc/profile.d/conda.sh
+    conda activate mq
+    export PATH=/root/.cargo/bin:$PATH
+
+    python --version
+    python -c "import torch; print('torch', torch.__version__); print('cuda_available', torch.cuda.is_available())"
+    python -c "import triton, einops, transformers, peft, pysam, polars, pyarrow; print('imports_ok')"
+    mq --help
+    command -v pentabase_conv
+    command -v samtools
+    command -v bedtools
+    command -v pigz

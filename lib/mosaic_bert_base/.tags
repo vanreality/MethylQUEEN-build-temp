@@ -1,0 +1,221 @@
+!_TAG_FILE_FORMAT	2	/extended format; --format=1 will not append ;" to lines/
+!_TAG_FILE_SORTED	1	/0=unsorted, 1=sorted, 2=foldcase/
+!_TAG_PROGRAM_AUTHOR	Darren Hiebert	/dhiebert@users.sourceforge.net/
+!_TAG_PROGRAM_NAME	Exuberant Ctags	//
+!_TAG_PROGRAM_URL	http://ctags.sourceforge.net	/official site/
+!_TAG_PROGRAM_VERSION	5.8	//
+ACT2FN	bert_layers.py	/^from transformers.activations import ACT2FN$/;"	i
+ACT2FN	bert_layers_smt.py	/^from transformers.activations import ACT2FN$/;"	i
+BertConfig	configuration_bert.py	/^class BertConfig(TransformersBertConfig):$/;"	c
+BertEmbeddings	bert_layers.py	/^class BertEmbeddings(nn.Module):$/;"	c
+BertEmbeddings	bert_layers_smt.py	/^class BertEmbeddings(nn.Module):$/;"	c
+BertEncoder	bert_layers.py	/^class BertEncoder(nn.Module):$/;"	c
+BertEncoder	bert_layers_smt.py	/^class BertEncoder(nn.Module):$/;"	c
+BertForMaskedLM	bert_layers.py	/^class BertForMaskedLM(BertPreTrainedModel):$/;"	c
+BertForMaskedLM	bert_layers_smt.py	/^class BertForMaskedLM(BertPreTrainedModel):$/;"	c
+BertForMultipleChoice	bert_layers.py	/^class BertForMultipleChoice(BertPreTrainedModel):$/;"	c
+BertForMultipleChoice	bert_layers_smt.py	/^class BertForMultipleChoice(BertPreTrainedModel):$/;"	c
+BertForNextSentencePrediction	bert_layers.py	/^class BertForNextSentencePrediction(BertPreTrainedModel):$/;"	c
+BertForNextSentencePrediction	bert_layers_smt.py	/^class BertForNextSentencePrediction(BertPreTrainedModel):$/;"	c
+BertForPreTraining	bert_layers.py	/^class BertForPreTraining(BertPreTrainedModel):$/;"	c
+BertForPreTraining	bert_layers_smt.py	/^class BertForPreTraining(BertPreTrainedModel):$/;"	c
+BertForQuestionAnswering	bert_layers.py	/^class BertForQuestionAnswering(BertPreTrainedModel):$/;"	c
+BertForQuestionAnswering	bert_layers_smt.py	/^class BertForQuestionAnswering(BertPreTrainedModel):$/;"	c
+BertForSequenceClassification	bert_layers.py	/^class BertForSequenceClassification(BertPreTrainedModel):$/;"	c
+BertForSequenceClassification	bert_layers_smt.py	/^class BertForSequenceClassification(BertPreTrainedModel):$/;"	c
+BertForTokenClassification	bert_layers.py	/^class BertForTokenClassification(BertPreTrainedModel):$/;"	c
+BertForTokenClassification	bert_layers_smt.py	/^class BertForTokenClassification(BertPreTrainedModel):$/;"	c
+BertGatedLinearUnitMLP	bert_layers.py	/^class BertGatedLinearUnitMLP(nn.Module):$/;"	c
+BertGatedLinearUnitMLP	bert_layers_smt.py	/^class BertGatedLinearUnitMLP(nn.Module):$/;"	c
+BertLMHeadModel	bert_layers.py	/^class BertLMHeadModel(BertPreTrainedModel):$/;"	c
+BertLMHeadModel	bert_layers_smt.py	/^class BertLMHeadModel(BertPreTrainedModel):$/;"	c
+BertLMPredictionHead	bert_layers.py	/^class BertLMPredictionHead(nn.Module):$/;"	c
+BertLMPredictionHead	bert_layers_smt.py	/^class BertLMPredictionHead(nn.Module):$/;"	c
+BertLayer	bert_layers.py	/^class BertLayer(nn.Module):$/;"	c
+BertLayer	bert_layers_smt.py	/^class BertLayer(nn.Module):$/;"	c
+BertModel	bert_layers.py	/^class BertModel(BertPreTrainedModel):$/;"	c
+BertModel	bert_layers_smt.py	/^class BertModel(BertPreTrainedModel):$/;"	c
+BertOnlyMLMHead	bert_layers.py	/^class BertOnlyMLMHead(nn.Module):$/;"	c
+BertOnlyMLMHead	bert_layers_smt.py	/^class BertOnlyMLMHead(nn.Module):$/;"	c
+BertOnlyNSPHead	bert_layers.py	/^class BertOnlyNSPHead(nn.Module):$/;"	c
+BertOnlyNSPHead	bert_layers_smt.py	/^class BertOnlyNSPHead(nn.Module):$/;"	c
+BertPooler	bert_layers.py	/^class BertPooler(nn.Module):$/;"	c
+BertPooler	bert_layers_smt.py	/^class BertPooler(nn.Module):$/;"	c
+BertPreTrainedModel	bert_layers.py	/^from transformers.models.bert.modeling_bert import BertPreTrainedModel$/;"	i
+BertPreTrainedModel	bert_layers_smt.py	/^from transformers.models.bert.modeling_bert import BertPreTrainedModel$/;"	i
+BertPredictionHeadTransform	bert_layers.py	/^class BertPredictionHeadTransform(nn.Module):$/;"	c
+BertPredictionHeadTransform	bert_layers_smt.py	/^class BertPredictionHeadTransform(nn.Module):$/;"	c
+BertSelfOutput	bert_layers.py	/^class BertSelfOutput(nn.Module):$/;"	c
+BertSelfOutput	bert_layers_smt.py	/^class BertSelfOutput(nn.Module):$/;"	c
+BertUnpadAttention	bert_layers.py	/^class BertUnpadAttention(nn.Module):$/;"	c
+BertUnpadAttention	bert_layers_smt.py	/^class BertUnpadAttention(nn.Module):$/;"	c
+BertUnpadSelfAttention	bert_layers.py	/^class BertUnpadSelfAttention(nn.Module):$/;"	c
+BertUnpadSelfAttention	bert_layers_smt.py	/^class BertUnpadSelfAttention(nn.Module):$/;"	c
+F	bert_padding.py	/^import torch.nn.functional as F$/;"	i
+IndexFirstAxis	bert_padding.py	/^class IndexFirstAxis(torch.autograd.Function):$/;"	c
+IndexPutFirstAxis	bert_padding.py	/^class IndexPutFirstAxis(torch.autograd.Function):$/;"	c
+List	bert_layers.py	/^from typing import List, Optional, Tuple, Union$/;"	i
+List	bert_layers_smt.py	/^from typing import List, Optional, Tuple, Union$/;"	i
+MaskedLMOutput	bert_layers.py	/^from transformers.modeling_outputs import (MaskedLMOutput,$/;"	i
+MaskedLMOutput	bert_layers_smt.py	/^from transformers.modeling_outputs import (MaskedLMOutput,$/;"	i
+Optional	bert_layers.py	/^from typing import List, Optional, Tuple, Union$/;"	i
+Optional	bert_layers_smt.py	/^from typing import List, Optional, Tuple, Union$/;"	i
+TransformersBertConfig	configuration_bert.py	/^from transformers import BertConfig as TransformersBertConfig$/;"	i
+Tuple	bert_layers.py	/^from typing import List, Optional, Tuple, Union$/;"	i
+Tuple	bert_layers_smt.py	/^from typing import List, Optional, Tuple, Union$/;"	i
+Tuple	bert_padding.py	/^from typing import Tuple, cast$/;"	i
+Union	bert_layers.py	/^from typing import List, Optional, Tuple, Union$/;"	i
+Union	bert_layers_smt.py	/^from typing import List, Optional, Tuple, Union$/;"	i
+_FlashAttnFunc	flash_attn_triton.py	/^class _FlashAttnFunc(torch.autograd.Function):$/;"	c
+_FlashAttnQKVPackedFunc	flash_attn_triton.py	/^class _FlashAttnQKVPackedFunc(torch.autograd.Function):$/;"	c
+__init__	bert_layers.py	/^	def __init__(self, config):$/;"	m	class:BertEmbeddings
+__init__	bert_layers.py	/^	def __init__(self, config):$/;"	m	class:BertEncoder
+__init__	bert_layers.py	/^	def __init__(self, config):$/;"	m	class:BertForMaskedLM
+__init__	bert_layers.py	/^	def __init__(self, config):$/;"	m	class:BertForSequenceClassification
+__init__	bert_layers.py	/^	def __init__(self, config):$/;"	m	class:BertGatedLinearUnitMLP
+__init__	bert_layers.py	/^	def __init__(self, config):$/;"	m	class:BertLayer
+__init__	bert_layers.py	/^	def __init__(self, config):$/;"	m	class:BertOnlyNSPHead
+__init__	bert_layers.py	/^	def __init__(self, config):$/;"	m	class:BertPooler
+__init__	bert_layers.py	/^	def __init__(self, config):$/;"	m	class:BertPredictionHeadTransform
+__init__	bert_layers.py	/^	def __init__(self, config):$/;"	m	class:BertSelfOutput
+__init__	bert_layers.py	/^	def __init__(self, config):$/;"	m	class:BertUnpadAttention
+__init__	bert_layers.py	/^	def __init__(self, config):$/;"	m	class:BertUnpadSelfAttention
+__init__	bert_layers.py	/^	def __init__(self, config, add_pooling_layer=True):$/;"	m	class:BertModel
+__init__	bert_layers.py	/^	def __init__(self, config, bert_model_embedding_weights):$/;"	m	class:BertLMPredictionHead
+__init__	bert_layers.py	/^	def __init__(self, config, bert_model_embedding_weights):$/;"	m	class:BertOnlyMLMHead
+__init__	bert_layers_smt.py	/^	def __init__(self, config):$/;"	m	class:BertEmbeddings
+__init__	bert_layers_smt.py	/^	def __init__(self, config):$/;"	m	class:BertEncoder
+__init__	bert_layers_smt.py	/^	def __init__(self, config):$/;"	m	class:BertForMaskedLM
+__init__	bert_layers_smt.py	/^	def __init__(self, config):$/;"	m	class:BertForSequenceClassification
+__init__	bert_layers_smt.py	/^	def __init__(self, config):$/;"	m	class:BertGatedLinearUnitMLP
+__init__	bert_layers_smt.py	/^	def __init__(self, config):$/;"	m	class:BertLayer
+__init__	bert_layers_smt.py	/^	def __init__(self, config):$/;"	m	class:BertOnlyNSPHead
+__init__	bert_layers_smt.py	/^	def __init__(self, config):$/;"	m	class:BertPooler
+__init__	bert_layers_smt.py	/^	def __init__(self, config):$/;"	m	class:BertPredictionHeadTransform
+__init__	bert_layers_smt.py	/^	def __init__(self, config):$/;"	m	class:BertSelfOutput
+__init__	bert_layers_smt.py	/^	def __init__(self, config):$/;"	m	class:BertUnpadAttention
+__init__	bert_layers_smt.py	/^	def __init__(self, config):$/;"	m	class:BertUnpadSelfAttention
+__init__	bert_layers_smt.py	/^	def __init__(self, config, add_pooling_layer=True):$/;"	m	class:BertModel
+__init__	bert_layers_smt.py	/^	def __init__(self, config, bert_model_embedding_weights):$/;"	m	class:BertLMPredictionHead
+__init__	bert_layers_smt.py	/^	def __init__(self, config, bert_model_embedding_weights):$/;"	m	class:BertOnlyMLMHead
+__init__	configuration_bert.py	/^    def __init__($/;"	m	class:BertConfig
+_bwd_kernel	flash_attn_triton.py	/^def _bwd_kernel($/;"	f
+_bwd_kernel_one_col_block	flash_attn_triton.py	/^def _bwd_kernel_one_col_block($/;"	f
+_bwd_preprocess_do_o_dot	flash_attn_triton.py	/^def _bwd_preprocess_do_o_dot($/;"	f
+_flash_attn_backward	flash_attn_triton.py	/^def _flash_attn_backward(do,$/;"	f
+_flash_attn_forward	flash_attn_triton.py	/^def _flash_attn_forward(q, k, v, bias=None, causal=False, softmax_scale=None):$/;"	f
+_fwd_kernel	flash_attn_triton.py	/^def _fwd_kernel($/;"	f
+_get_alibi_head_slopes	bert_layers.py	/^		def _get_alibi_head_slopes(n_heads: int) -> List[float]:$/;"	f	function:BertEncoder.rebuild_alibi_tensor
+_get_alibi_head_slopes	bert_layers_smt.py	/^		def _get_alibi_head_slopes(n_heads: int) -> List[float]:$/;"	f	function:BertEncoder.rebuild_alibi_tensor
+backward	bert_padding.py	/^    def backward(ctx, grad_output: torch.Tensor) -> Tuple[torch.Tensor, None]:$/;"	m	class:IndexFirstAxis
+backward	bert_padding.py	/^    def backward(ctx,$/;"	m	class:IndexPutFirstAxis
+backward	flash_attn_triton.py	/^    def backward(ctx, do):$/;"	m	class:_FlashAttnFunc
+backward	flash_attn_triton.py	/^    def backward(ctx, do):$/;"	m	class:_FlashAttnQKVPackedFunc
+cast	bert_padding.py	/^from typing import Tuple, cast$/;"	i
+configs	flash_attn_triton.py	/^    configs=[$/;"	v
+consume_prefix_in_state_dict_if_present	bert_layers.py	/^from torch.nn.modules.utils import consume_prefix_in_state_dict_if_present$/;"	i
+consume_prefix_in_state_dict_if_present	bert_layers_smt.py	/^from torch.nn.modules.utils import consume_prefix_in_state_dict_if_present$/;"	i
+copy	bert_layers.py	/^import copy$/;"	i
+copy	bert_layers_smt.py	/^import copy$/;"	i
+flash_attn_func	flash_attn_triton.py	/^flash_attn_func = _FlashAttnFunc.apply$/;"	v
+flash_attn_qkvpacked_func	bert_layers.py	/^	flash_attn_qkvpacked_func = None$/;"	v
+flash_attn_qkvpacked_func	bert_layers.py	/^	from .flash_attn_triton import flash_attn_qkvpacked_func$/;"	i
+flash_attn_qkvpacked_func	bert_layers_smt.py	/^	flash_attn_qkvpacked_func = None$/;"	v
+flash_attn_qkvpacked_func	bert_layers_smt.py	/^	from .flash_attn_triton import flash_attn_qkvpacked_func$/;"	i
+flash_attn_qkvpacked_func	flash_attn_triton.py	/^flash_attn_qkvpacked_func = _FlashAttnQKVPackedFunc.apply$/;"	v
+forward	bert_layers.py	/^	def forward($/;"	m	class:BertEmbeddings
+forward	bert_layers.py	/^	def forward($/;"	m	class:BertEncoder
+forward	bert_layers.py	/^	def forward($/;"	m	class:BertForMaskedLM
+forward	bert_layers.py	/^	def forward($/;"	m	class:BertForSequenceClassification
+forward	bert_layers.py	/^	def forward($/;"	m	class:BertLayer
+forward	bert_layers.py	/^	def forward($/;"	m	class:BertModel
+forward	bert_layers.py	/^	def forward($/;"	m	class:BertUnpadAttention
+forward	bert_layers.py	/^	def forward(self, hidden_states: torch.Tensor) -> torch.Tensor:$/;"	m	class:BertGatedLinearUnitMLP
+forward	bert_layers.py	/^	def forward(self, hidden_states: torch.Tensor) -> torch.Tensor:$/;"	m	class:BertLMPredictionHead
+forward	bert_layers.py	/^	def forward(self, hidden_states: torch.Tensor) -> torch.Tensor:$/;"	m	class:BertPredictionHeadTransform
+forward	bert_layers.py	/^	def forward(self, hidden_states: torch.Tensor, cu_seqlens: torch.Tensor,$/;"	m	class:BertUnpadSelfAttention
+forward	bert_layers.py	/^	def forward(self, hidden_states: torch.Tensor,$/;"	m	class:BertSelfOutput
+forward	bert_layers.py	/^	def forward(self, pooled_output: torch.Tensor) -> torch.Tensor:$/;"	m	class:BertOnlyNSPHead
+forward	bert_layers.py	/^	def forward(self, sequence_output: torch.Tensor) -> torch.Tensor:$/;"	m	class:BertOnlyMLMHead
+forward	bert_layers.py	/^	def forward(self,$/;"	m	class:BertPooler
+forward	bert_layers_smt.py	/^	def forward($/;"	m	class:BertEmbeddings
+forward	bert_layers_smt.py	/^	def forward($/;"	m	class:BertEncoder
+forward	bert_layers_smt.py	/^	def forward($/;"	m	class:BertForMaskedLM
+forward	bert_layers_smt.py	/^	def forward($/;"	m	class:BertForSequenceClassification
+forward	bert_layers_smt.py	/^	def forward($/;"	m	class:BertLayer
+forward	bert_layers_smt.py	/^	def forward($/;"	m	class:BertModel
+forward	bert_layers_smt.py	/^	def forward($/;"	m	class:BertUnpadAttention
+forward	bert_layers_smt.py	/^	def forward(self, hidden_states: torch.Tensor) -> torch.Tensor:$/;"	m	class:BertGatedLinearUnitMLP
+forward	bert_layers_smt.py	/^	def forward(self, hidden_states: torch.Tensor) -> torch.Tensor:$/;"	m	class:BertLMPredictionHead
+forward	bert_layers_smt.py	/^	def forward(self, hidden_states: torch.Tensor) -> torch.Tensor:$/;"	m	class:BertPredictionHeadTransform
+forward	bert_layers_smt.py	/^	def forward(self, hidden_states: torch.Tensor, cu_seqlens: torch.Tensor,$/;"	m	class:BertUnpadSelfAttention
+forward	bert_layers_smt.py	/^	def forward(self, hidden_states: torch.Tensor,$/;"	m	class:BertSelfOutput
+forward	bert_layers_smt.py	/^	def forward(self, pooled_output: torch.Tensor) -> torch.Tensor:$/;"	m	class:BertOnlyNSPHead
+forward	bert_layers_smt.py	/^	def forward(self, sequence_output: torch.Tensor) -> torch.Tensor:$/;"	m	class:BertOnlyMLMHead
+forward	bert_layers_smt.py	/^	def forward(self,$/;"	m	class:BertPooler
+forward	bert_padding.py	/^    def forward(ctx, input: torch.Tensor,$/;"	m	class:IndexFirstAxis
+forward	bert_padding.py	/^    def forward(ctx, values: torch.Tensor, indices: torch.Tensor,$/;"	m	class:IndexPutFirstAxis
+forward	flash_attn_triton.py	/^    def forward(ctx, q, k, v, bias=None, causal=False, softmax_scale=None):$/;"	m	class:_FlashAttnFunc
+forward	flash_attn_triton.py	/^    def forward(ctx, qkv, bias=None, causal=False, softmax_scale=None):$/;"	m	class:_FlashAttnQKVPackedFunc
+from_composer	bert_layers.py	/^	def from_composer(cls,$/;"	m	class:BertForMaskedLM
+from_composer	bert_layers.py	/^	def from_composer(cls,$/;"	m	class:BertForSequenceClassification
+from_composer	bert_layers_smt.py	/^	def from_composer(cls,$/;"	m	class:BertForMaskedLM
+from_composer	bert_layers_smt.py	/^	def from_composer(cls,$/;"	m	class:BertForSequenceClassification
+get_input_embeddings	bert_layers.py	/^	def get_input_embeddings(self):$/;"	m	class:BertModel
+get_input_embeddings	bert_layers_smt.py	/^	def get_input_embeddings(self):$/;"	m	class:BertModel
+get_output_embeddings	bert_layers.py	/^	def get_output_embeddings(self):$/;"	m	class:BertForMaskedLM
+get_output_embeddings	bert_layers_smt.py	/^	def get_output_embeddings(self):$/;"	m	class:BertForMaskedLM
+get_slopes_power_of_2	bert_layers.py	/^			def get_slopes_power_of_2(n_heads: int) -> List[float]:$/;"	f	function:BertEncoder.rebuild_alibi_tensor._get_alibi_head_slopes
+get_slopes_power_of_2	bert_layers_smt.py	/^			def get_slopes_power_of_2(n_heads: int) -> List[float]:$/;"	f	function:BertEncoder.rebuild_alibi_tensor._get_alibi_head_slopes
+ignore	flash_attn_triton.py	/^import triton  # type: ignore (reportMissingImports)$/;"	i
+ignore	flash_attn_triton.py	/^import triton.language as tl  # type: ignore (reportMissingImports)$/;"	i
+index_first_axis	bert_layers.py	/^from .bert_padding import (index_first_axis,$/;"	i
+index_first_axis	bert_layers_smt.py	/^from .bert_padding import (index_first_axis,$/;"	i
+index_first_axis	bert_padding.py	/^index_first_axis = IndexFirstAxis.apply$/;"	v
+index_put_first_axis	bert_padding.py	/^index_put_first_axis = IndexPutFirstAxis.apply$/;"	v
+init_to_zero	flash_attn_triton.py	/^def init_to_zero(name):$/;"	f
+key	flash_attn_triton.py	/^    key=[$/;"	v
+logger	bert_layers.py	/^logger = logging.getLogger(__name__)$/;"	v
+logger	bert_layers_smt.py	/^logger = logging.getLogger(__name__)$/;"	v
+logging	bert_layers.py	/^import logging$/;"	i
+logging	bert_layers_smt.py	/^import logging$/;"	i
+math	bert_layers.py	/^import math$/;"	i
+math	bert_layers_smt.py	/^import math$/;"	i
+math	flash_attn_triton.py	/^import math$/;"	i
+nn	bert_layers.py	/^import torch.nn as nn$/;"	i
+nn	bert_layers_smt.py	/^import torch.nn as nn$/;"	i
+nn	bert_padding.py	/^import torch.nn.functional as F$/;"	i
+num_stages	flash_attn_triton.py	/^                      num_stages=1),$/;"	v
+num_warps	flash_attn_triton.py	/^                      num_warps=8,$/;"	v
+pad_input	bert_padding.py	/^def pad_input(hidden_states: torch.Tensor, indices: torch.Tensor, batch: int,$/;"	f
+prepare_inputs_for_generation	bert_layers.py	/^	def prepare_inputs_for_generation(self, input_ids: torch.Tensor,$/;"	m	class:BertForMaskedLM
+prepare_inputs_for_generation	bert_layers_smt.py	/^	def prepare_inputs_for_generation(self, input_ids: torch.Tensor,$/;"	m	class:BertForMaskedLM
+rearrange	bert_layers.py	/^from einops import rearrange$/;"	i
+rearrange	bert_layers_smt.py	/^from einops import rearrange$/;"	i
+rearrange	bert_padding.py	/^from einops import rearrange, repeat$/;"	i
+rebuild_alibi_tensor	bert_layers.py	/^	def rebuild_alibi_tensor(self,$/;"	m	class:BertEncoder
+rebuild_alibi_tensor	bert_layers_smt.py	/^	def rebuild_alibi_tensor(self,$/;"	m	class:BertEncoder
+repeat	bert_padding.py	/^from einops import rearrange, repeat$/;"	i
+repeat	flash_attn_triton.py	/^from einops import repeat$/;"	i
+reportMissingImports	flash_attn_triton.py	/^import triton  # type: ignore (reportMissingImports)$/;"	i
+reportMissingImports	flash_attn_triton.py	/^import triton.language as tl  # type: ignore (reportMissingImports)$/;"	i
+set_input_embeddings	bert_layers.py	/^	def set_input_embeddings(self, value):$/;"	m	class:BertModel
+set_input_embeddings	bert_layers_smt.py	/^	def set_input_embeddings(self, value):$/;"	m	class:BertModel
+set_output_embeddings	bert_layers.py	/^	def set_output_embeddings(self, new_embeddings):$/;"	m	class:BertForMaskedLM
+set_output_embeddings	bert_layers_smt.py	/^	def set_output_embeddings(self, new_embeddings):$/;"	m	class:BertForMaskedLM
+tl	flash_attn_triton.py	/^import triton.language as tl  # type: ignore (reportMissingImports)$/;"	i
+torch	bert_layers.py	/^import torch$/;"	i
+torch	bert_layers.py	/^import torch.nn as nn$/;"	i
+torch	bert_layers_smt.py	/^import torch$/;"	i
+torch	bert_layers_smt.py	/^import torch.nn as nn$/;"	i
+torch	bert_padding.py	/^import torch$/;"	i
+torch	bert_padding.py	/^import torch.nn.functional as F$/;"	i
+torch	flash_attn_triton.py	/^import torch$/;"	i
+triton	flash_attn_triton.py	/^import triton  # type: ignore (reportMissingImports)$/;"	i
+triton	flash_attn_triton.py	/^import triton.language as tl  # type: ignore (reportMissingImports)$/;"	i
+type	flash_attn_triton.py	/^import triton  # type: ignore (reportMissingImports)$/;"	i
+type	flash_attn_triton.py	/^import triton.language as tl  # type: ignore (reportMissingImports)$/;"	i
+unpad_input	bert_padding.py	/^def unpad_input($/;"	f
+unpad_input_only	bert_padding.py	/^def unpad_input_only($/;"	f
+warnings	bert_layers.py	/^import warnings$/;"	i
+warnings	bert_layers_smt.py	/^import warnings$/;"	i
